@@ -1,0 +1,142 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\source\\repos\\assignment 5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{94ACA2BF-CEC8-480A-F28A-C143CD0907C5}|assignment 5\\assignment 5.csproj|c:\\users\\asus\\source\\repos\\assignment 5\\assignment 5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94ACA2BF-CEC8-480A-F28A-C143CD0907C5}|assignment 5\\assignment 5.csproj|solutionrelative:assignment 5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94ACA2BF-CEC8-480A-F28A-C143CD0907C5}|assignment 5\\assignment 5.csproj|c:\\users\\asus\\source\\repos\\assignment 5\\assignment 5\\deliverycenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94ACA2BF-CEC8-480A-F28A-C143CD0907C5}|assignment 5\\assignment 5.csproj|solutionrelative:assignment 5\\deliverycenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94ACA2BF-CEC8-480A-F28A-C143CD0907C5}|assignment 5\\assignment 5.csproj|c:\\users\\asus\\source\\repos\\assignment 5\\assignment 5\\deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94ACA2BF-CEC8-480A-F28A-C143CD0907C5}|assignment 5\\assignment 5.csproj|solutionrelative:assignment 5\\deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94ACA2BF-CEC8-480A-F28A-C143CD0907C5}|assignment 5\\assignment 5.csproj|c:\\users\\asus\\source\\repos\\assignment 5\\assignment 5\\internationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94ACA2BF-CEC8-480A-F28A-C143CD0907C5}|assignment 5\\assignment 5.csproj|solutionrelative:assignment 5\\internationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94ACA2BF-CEC8-480A-F28A-C143CD0907C5}|assignment 5\\assignment 5.csproj|c:\\users\\asus\\source\\repos\\assignment 5\\assignment 5\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94ACA2BF-CEC8-480A-F28A-C143CD0907C5}|assignment 5\\assignment 5.csproj|solutionrelative:assignment 5\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94ACA2BF-CEC8-480A-F28A-C143CD0907C5}|assignment 5\\assignment 5.csproj|c:\\users\\asus\\source\\repos\\assignment 5\\assignment 5\\standardshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94ACA2BF-CEC8-480A-F28A-C143CD0907C5}|assignment 5\\assignment 5.csproj|solutionrelative:assignment 5\\standardshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94ACA2BF-CEC8-480A-F28A-C143CD0907C5}|assignment 5\\assignment 5.csproj|c:\\users\\asus\\source\\repos\\assignment 5\\assignment 5\\expressshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94ACA2BF-CEC8-480A-F28A-C143CD0907C5}|assignment 5\\assignment 5.csproj|solutionrelative:assignment 5\\expressshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DeliveryCenter.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\assignment 5\\assignment 5\\DeliveryCenter.cs",
+              "RelativeDocumentMoniker": "assignment 5\\DeliveryCenter.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\assignment 5\\assignment 5\\DeliveryCenter.cs",
+              "RelativeToolTip": "assignment 5\\DeliveryCenter.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwDEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T14:54:35.079Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeliveryAddress.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\assignment 5\\assignment 5\\DeliveryAddress.cs",
+              "RelativeDocumentMoniker": "assignment 5\\DeliveryAddress.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\assignment 5\\assignment 5\\DeliveryAddress.cs",
+              "RelativeToolTip": "assignment 5\\DeliveryAddress.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T14:55:00.471Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Shipment.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\assignment 5\\assignment 5\\Shipment.cs",
+              "RelativeDocumentMoniker": "assignment 5\\Shipment.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\assignment 5\\assignment 5\\Shipment.cs",
+              "RelativeToolTip": "assignment 5\\Shipment.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAcwDcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T14:51:02.268Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StandardShipment.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\assignment 5\\assignment 5\\StandardShipment.cs",
+              "RelativeDocumentMoniker": "assignment 5\\StandardShipment.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\assignment 5\\assignment 5\\StandardShipment.cs",
+              "RelativeToolTip": "assignment 5\\StandardShipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T03:49:45.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InternationalShipment.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\assignment 5\\assignment 5\\InternationalShipment.cs",
+              "RelativeDocumentMoniker": "assignment 5\\InternationalShipment.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\assignment 5\\assignment 5\\InternationalShipment.cs",
+              "RelativeToolTip": "assignment 5\\InternationalShipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T04:24:23.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\assignment 5\\assignment 5\\Program.cs",
+              "RelativeDocumentMoniker": "assignment 5\\Program.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\assignment 5\\assignment 5\\Program.cs",
+              "RelativeToolTip": "assignment 5\\Program.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAuwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T14:49:03.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ExpressShipment.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\assignment 5\\assignment 5\\ExpressShipment.cs",
+              "RelativeDocumentMoniker": "assignment 5\\ExpressShipment.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\assignment 5\\assignment 5\\ExpressShipment.cs",
+              "RelativeToolTip": "assignment 5\\ExpressShipment.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAIwCEAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T04:13:54.464Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
